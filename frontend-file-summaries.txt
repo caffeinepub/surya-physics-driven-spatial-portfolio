@@ -1,0 +1,5 @@
+{
+  "frontend/src/App.tsx": "Minimal App component placeholder required by main.tsx; the actual portfolio is served as a standalone HTML file at frontend/public/index.html.",
+  "frontend/src/index.css": "Global stylesheet with Tailwind directives and OKLCH CSS custom property design tokens for both light and dark themes, placed in src/ so main.tsx can resolve the import.",
+  "frontend/public/index.html": "Complete self-contained portfolio for Surya Ravichandran with all 7 chapters (Hero, Philosophy, Projects, AI Systems, Achievements, Experience, Contact), featuring a custom inertial scroll physics engine, horizontal project rail, morph-expand project overlay, floating capsule animations with SVG connection lines, IntersectionObserver scroll-reveal, and full SEO/Schema.org metadata — all CSS and JS embedded inline with zero external dependencies."
+}

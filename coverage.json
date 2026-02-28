@@ -1,0 +1,82 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-28T15:20:39.968Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 5,
+    "implemented": 5,
+    "items": [
+      {
+        "id": "REQ-17",
+        "summary": "Rebuild the entire single self-contained HTML file (`frontend/public/index.html`) for Surya Ravichandran's 7-chapter spatial portfolio from scratch, fixing all reported JavaScript errors. The file must be fully production-ready with all CSS and JavaScript embedded, zero external dependencies (system font stack only), and must pass without console errors. Include proper SEO meta tags (title, description, og:title, og:description, og:image), canonical URL, and a Schema.org Person JSON-LD block with name 'Surya Ravichandran', jobTitle 'Creative Systems Engineer · AI/ML Developer · Unreal Engine & 3D Creator', email 'suryaravichandran006@gmail.com', and location 'Chennai, India'.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/public/index.html"
+        ],
+        "matchedFiles": [
+          "frontend/public/index.html"
+        ]
+      },
+      {
+        "id": "REQ-18",
+        "summary": "Fix the custom inertial smooth scroll system. The SmoothScroll class must correctly track `current`, `target`, `velocity`, `ease: 0.08`, `damping: 0.85`, apply lerp per layer (main 0.08, background 0.04, floating accents 0.06 with 50ms delay), spring overshoot on fast scroll (damping 0.75, stiffness 0.15), and disable native scroll on body — all without throwing errors or causing scroll jank.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/public/index.html"
+        ],
+        "matchedFiles": [
+          "frontend/public/index.html"
+        ]
+      },
+      {
+        "id": "REQ-19",
+        "summary": "Fix the Chapter 3 horizontal-scroll project rail and morph-expand overlay. The 400vh sticky section must correctly map vertical scroll progress to horizontal translateX, the infinite rail loop must reset position cleanly, and the card morph-expand overlay must animate from the card's getBoundingClientRect() to full viewport and back without errors. All hover light-sweep, touch momentum, and auto-advance logic must work error-free.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/public/index.html"
+        ],
+        "matchedFiles": [
+          "frontend/public/index.html"
+        ]
+      },
+      {
+        "id": "REQ-20",
+        "summary": "Fix the Chapter 4 AI Systems floating capsule physics and SVG connection lines. The requestAnimationFrame loop driving capsule drift via sin/cos must not throw errors; capsules must float smoothly on desktop and be static on mobile (< 768px). SVG proximity connection lines must update correctly each frame without errors.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/public/index.html"
+        ],
+        "matchedFiles": [
+          "frontend/public/index.html"
+        ]
+      },
+      {
+        "id": "REQ-21",
+        "summary": "Fix the multi-plane parallax depth system and all IntersectionObserver-based scroll-reveal animations across all chapters. Parallax layers (0.3x, 0.5x, 1x, 1.15x) must update correctly inside the single top-level rAF loop. All chapter fade-up, blur-reveal, and staggered entrance animations triggered by IntersectionObserver must fire correctly without errors.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/public/index.html"
+        ],
+        "matchedFiles": [
+          "frontend/public/index.html"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "build-template/README.md",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/public/index.html",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

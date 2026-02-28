@@ -1,0 +1,95 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-rebuild-the-entire-single-self-contained-html-file-frontend-public-index-html-for-surya-ravichandran-s-7-chapter-spatial-portfolio-from-scratch-fixing-all-reported-javascript-errors-the-file-must-be-fully-production-ready-with-all-css-and-javascript-embedded-zero-external-dependencies-system-font-stack-only-and-must-pass-without-console-errors-include-proper-seo-meta-tags-title-description-og-title-og-description-og-image-canonical-url-and-a-schema-org-person-json-ld-block-with-name-surya-ravichandran-jobtitle-creative-systems-engineer-ai-ml-developer-unreal-engine-3d-creator-email-suryaravichandran006-gmail-com-and-location-chennai-india",
+      "featureTitle": "Rebuild the entire single self-contained HTML file (`frontend/public/index.html`) for Surya Ravichandran's 7-chapter spatial portfolio from scratch, fixing all reported JavaScript errors. The file must be fully production-ready with all CSS and JavaScript embedded, zero external dependencies (system font stack only), and must pass without console errors. Include proper SEO meta tags (title, description, og:title, og:description, og:image), canonical URL, and a Schema.org Person JSON-LD block with name 'Surya Ravichandran', jobTitle 'Creative Systems Engineer · AI/ML Developer · Unreal Engine & 3D Creator', email 'suryaravichandran006@gmail.com', and location 'Chennai, India'.",
+      "files": [
+        "frontend/public/index.html"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-17"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-fix-the-custom-inertial-smooth-scroll-system-the-smoothscroll-class-must-correctly-track-current-target-velocity-ease-0-08-damping-0-85-apply-lerp-per-layer-main-0-08-background-0-04-floating-accents-0-06-with-50ms-delay-spring-overshoot-on-fast-scroll-damping-0-75-stiffness-0-15-and-disable-native-scroll-on-body-all-without-throwing-errors-or-causing-scroll-jank",
+      "featureTitle": "Fix the custom inertial smooth scroll system. The SmoothScroll class must correctly track `current`, `target`, `velocity`, `ease: 0.08`, `damping: 0.85`, apply lerp per layer (main 0.08, background 0.04, floating accents 0.06 with 50ms delay), spring overshoot on fast scroll (damping 0.75, stiffness 0.15), and disable native scroll on body — all without throwing errors or causing scroll jank.",
+      "files": [
+        "frontend/public/index.html"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-18"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-fix-the-chapter-3-horizontal-scroll-project-rail-and-morph-expand-overlay-the-400vh-sticky-section-must-correctly-map-vertical-scroll-progress-to-horizontal-translatex-the-infinite-rail-loop-must-reset-position-cleanly-and-the-card-morph-expand-overlay-must-animate-from-the-card-s-getboundingclientrect-to-full-viewport-and-back-without-errors-all-hover-light-sweep-touch-momentum-and-auto-advance-logic-must-work-error-free",
+      "featureTitle": "Fix the Chapter 3 horizontal-scroll project rail and morph-expand overlay. The 400vh sticky section must correctly map vertical scroll progress to horizontal translateX, the infinite rail loop must reset position cleanly, and the card morph-expand overlay must animate from the card's getBoundingClientRect() to full viewport and back without errors. All hover light-sweep, touch momentum, and auto-advance logic must work error-free.",
+      "files": [
+        "frontend/public/index.html"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-19"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-fix-the-chapter-4-ai-systems-floating-capsule-physics-and-svg-connection-lines-the-requestanimationframe-loop-driving-capsule-drift-via-sin-cos-must-not-throw-errors-capsules-must-float-smoothly-on-desktop-and-be-static-on-mobile-768px-svg-proximity-connection-lines-must-update-correctly-each-frame-without-errors",
+      "featureTitle": "Fix the Chapter 4 AI Systems floating capsule physics and SVG connection lines. The requestAnimationFrame loop driving capsule drift via sin/cos must not throw errors; capsules must float smoothly on desktop and be static on mobile (< 768px). SVG proximity connection lines must update correctly each frame without errors.",
+      "files": [
+        "frontend/public/index.html"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-20"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-fix-the-multi-plane-parallax-depth-system-and-all-intersectionobserver-based-scroll-reveal-animations-across-all-chapters-parallax-layers-0-3x-0-5x-1x-1-15x-must-update-correctly-inside-the-single-top-level-raf-loop-all-chapter-fade-up-blur-reveal-and-staggered-entrance-animations-triggered-by-intersectionobserver-must-fire-correctly-without-errors",
+      "featureTitle": "Fix the multi-plane parallax depth system and all IntersectionObserver-based scroll-reveal animations across all chapters. Parallax layers (0.3x, 0.5x, 1x, 1.15x) must update correctly inside the single top-level rAF loop. All chapter fade-up, blur-reveal, and staggered entrance animations triggered by IntersectionObserver must fire correctly without errors.",
+      "files": [
+        "frontend/public/index.html"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-21"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

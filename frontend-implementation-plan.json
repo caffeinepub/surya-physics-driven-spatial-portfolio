@@ -1,0 +1,93 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Fix all JavaScript errors and rebuild clean production-ready portfolio",
+  "requirements": [
+    {
+      "id": "REQ-17",
+      "summary": "Rebuild the entire self-contained HTML file with all 7 chapters, fixing JavaScript errors and adding proper SEO meta tags and Schema.org JSON-LD",
+      "acceptanceCriteria": [
+        "The file renders without any JavaScript console errors or exceptions",
+        "All 7 chapters (Hero, Philosophy, Projects, AI Systems, Achievements, Experience, Contact) are fully visible and functional",
+        "No external resource dependencies — all CSS and JS are embedded inline",
+        "SEO meta tags and Schema.org JSON-LD are present and correct"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/index.html",
+          "operation": "modify",
+          "description": "Rebuild the entire self-contained HTML file from scratch with all CSS and JavaScript embedded inline. Include proper DOCTYPE, html lang attribute, comprehensive SEO meta tags (title: 'Surya Ravichandran — Creative Systems Engineer · AI/ML Developer · 3D Creator', description, og:title, og:description, og:image, canonical URL), and Schema.org Person JSON-LD block (name: 'Surya Ravichandran', jobTitle: 'Creative Systems Engineer · AI/ML Developer · Unreal Engine & 3D Creator', email: 'suryaravichandran006@gmail.com', location: 'Chennai, India'). Use system font stack only: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif. Ensure all 7 chapters render correctly with their complete markup: Hero with animated headline and orb, Philosophy with three columns, Projects horizontal rail, AI Systems floating capsules, Achievements grid, Experience timeline, Contact section. Light theme only with proper CSS custom properties. All animations must use only transform and opacity. Fix all variable declarations, function scoping, and event listener registration to eliminate console errors."
+        }
+      ]
+    },
+    {
+      "id": "REQ-18",
+      "summary": "Fix the custom inertial smooth scroll system with proper physics parameters and layer-specific lerp rates",
+      "acceptanceCriteria": [
+        "Scrolling the page produces smooth inertial movement with no console errors",
+        "Native scroll is disabled; all scrolling is driven by the custom physics loop",
+        "Fast scroll triggers spring overshoot and settles correctly",
+        "Resize debounce handler fires without errors"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/index.html",
+          "operation": "modify",
+          "description": "Fix the SmoothScroll class embedded in the script section. Ensure correct initialization of instance properties: current, target, velocity, ease (0.08), damping (0.85). Implement proper lerp calculation for multiple layers: main content at 0.08, background at 0.04, floating accents at 0.06 with 50ms delay. Add spring overshoot logic for fast scroll (damping 0.75, stiffness 0.15). Disable native scroll on body via CSS (overflow: hidden on html/body) and JavaScript (preventDefault on wheel/touchmove events). Implement resize debounce handler (250ms timeout) that recalculates scroll bounds without errors. Ensure the animation loop runs via requestAnimationFrame and all DOM queries succeed before applying transforms."
+        }
+      ]
+    },
+    {
+      "id": "REQ-19",
+      "summary": "Fix Chapter 3 horizontal-scroll project rail and morph-expand overlay with proper scroll mapping and animation",
+      "acceptanceCriteria": [
+        "Horizontal project rail scrolls in sync with vertical page scroll without errors",
+        "Infinite loop resets position seamlessly without visual jump",
+        "Clicking a project card opens the morph-expand overlay animating from card rect to full viewport",
+        "Closing the overlay reverses the morph animation back to the card rect",
+        "Touch swipe momentum works on mobile"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/index.html",
+          "operation": "modify",
+          "description": "Fix the Chapter 3 Projects section embedded script. Implement correct 400vh sticky section with scroll progress calculation that maps vertical scroll position to horizontal translateX on the project rail container. Fix infinite loop logic: when rail scrolls past its width, reset position by subtracting rail width without visual jump. Implement morph-expand overlay: on card click, capture card's getBoundingClientRect(), create overlay with initial position/size matching card rect, animate to full viewport (width: 100vw, height: 100vh, top: 0, left: 0) using transform and opacity only. On close, reverse animation back to original card rect. Add hover light-sweep effect using pseudo-elements and CSS transforms. Implement touch swipe momentum: capture touchstart/touchmove/touchend, calculate velocity, apply inertial scrolling with RAF loop. Add auto-advance timer (8s interval) that advances rail by one card width. Ensure all event listeners are properly attached and removed, all DOM queries succeed, and no null reference errors occur."
+        }
+      ]
+    },
+    {
+      "id": "REQ-20",
+      "summary": "Fix Chapter 4 AI Systems floating capsule physics and SVG connection lines with proper animation loop and mobile detection",
+      "acceptanceCriteria": [
+        "Floating capsule animation loop runs without console errors",
+        "On desktop, capsules drift with gentle sin/cos motion",
+        "On mobile, capsules are rendered statically with no animation loop running",
+        "SVG connection lines draw and update between nearby capsules without errors"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/index.html",
+          "operation": "modify",
+          "description": "Fix the Chapter 4 AI Systems section embedded script. Implement mobile detection (window.innerWidth < 768) and conditionally run animation loop only on desktop. For desktop: implement requestAnimationFrame loop driving capsule drift using sin/cos with time-based phase offsets and amplitude parameters for each capsule. Store base position for each capsule and apply transforms relative to base. Ensure animation loop ID is properly stored and cancellation works on cleanup. Implement SVG connection line system: for each frame, calculate distances between all capsule pairs, draw lines between pairs within proximity threshold (e.g., 200px), update SVG path d attributes with correct coordinates. Ensure SVG namespace is properly declared, all capsule elements are queried successfully before animation starts, and no null reference errors occur in the loop. On mobile, render capsules in static positions with no animation loop or SVG lines."
+        }
+      ]
+    },
+    {
+      "id": "REQ-21",
+      "summary": "Fix multi-plane parallax depth system and IntersectionObserver-based scroll-reveal animations across all chapters",
+      "acceptanceCriteria": [
+        "Parallax depth layers move at their respective speed ratios without console errors",
+        "IntersectionObserver callbacks fire correctly for all sections",
+        "Philosophy columns, Achievements cards, Experience entries all fade/slide in on scroll",
+        "Page load entrance sequence (background → nav → headline → orb) completes without errors"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/index.html",
+          "operation": "modify",
+          "description": "Fix the multi-plane parallax system embedded in the script. Ensure parallax layers are correctly identified via data-parallax attributes with speed values (0.3, 0.5, 1.0, 1.15). Integrate parallax updates into the single top-level requestAnimationFrame loop alongside smooth scroll. Calculate parallax offset as scrollY * (1 - speed) and apply via transform: translateY(). Fix IntersectionObserver setup: instantiate with correct options (root: null, threshold: [0, 0.2, 0.5], rootMargin: '-10% 0px'), observe all elements with data-reveal attribute. In callback, check if entry.isIntersecting and entry.intersectionRatio > 0.2, then add 'visible' class to trigger CSS transitions. Ensure Philosophy columns, Achievements cards, and Experience entries all have data-reveal attributes and CSS classes for fade-up and blur-reveal animations using opacity and transform only. Implement page load entrance sequence: use setTimeout cascade to add visible classes to background (0ms), nav (100ms), headline (300ms), orb (500ms). Ensure all DOM queries succeed before setting up observers and no null reference errors occur."
+        }
+      ]
+    }
+  ]
+}

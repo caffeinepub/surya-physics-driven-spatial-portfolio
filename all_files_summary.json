@@ -1,0 +1,15 @@
+{
+  "backend/main.mo": "Empty Motoko actor serving as the ICP backend placeholder with no implemented methods.",
+  "feature_evidence.json": "Feature evidence report listing implemented features with their IDs, titles, associated files, components, test IDs, and confidence levels for the portfolio rebuild project.",
+  "frontend-file-summaries.txt": "JSON map of frontend source files to short descriptions, documenting the purpose of App.tsx, index.css, and the main portfolio HTML file.",
+  "frontend/index.css": "Root Tailwind CSS file with OKLCH-based design tokens for light and dark themes, duplicated from the src/ version for the Vite entry point.",
+  "frontend/index.html": "Vite HTML entry point that mounts the React app by loading src/main.tsx into a root div.",
+  "frontend/public/index.html": "Complete self-contained portfolio for Surya Ravichandran with all 7 chapters, custom inertial scroll physics, horizontal project rail, morph-expand overlay, and full SEO/Schema.org metadata — all CSS and JS embedded inline with zero external dependencies.",
+  "frontend/src/App.tsx": "Minimal React App component that renders nothing, acting as a placeholder since the actual portfolio is served from the static HTML file.",
+  "frontend/src/hooks/useActor.ts": "React hook that creates and caches an ICP backend actor using React Query, returning either an authenticated or anonymous actor based on the current Internet Identity.",
+  "frontend/src/hooks/useInternetIdentity.ts": "React context, provider, and hook for Internet Identity authentication, managing login/logout state and persisting identity across page reloads via AuthClient.",
+  "frontend/src/index.css": "Global Tailwind stylesheet with OKLCH CSS custom property design tokens for light and dark themes used by the React app.",
+  "frontend/src/main.tsx": "React app entry point that wraps the App component with QueryClientProvider and InternetIdentityProvider before mounting to the DOM.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration for the frontend, extending the default theme with custom OKLCH-based color tokens, border radii, box shadows, accordion keyframe animations, and enabling typography, container-queries, and animate plugins.",
+  "project_state.json": "Project state descriptor (version 5) for Surya Ravichandran's single-file spatial portfolio, documenting architecture decisions, known JavaScript errors, and a list of existing features/fix requests covering smooth scroll, horizontal project rail, parallax, and other interactive systems."
+}

@@ -1,0 +1,252 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "Physics-driven spatial portfolio website for Surya Ravichandran — single HTML file with embedded CSS/JS. Features 7 chapters: Hero, Philosophy, horizontal-scroll Projects, AI Systems, Achievements, Experience, and Contact. Light theme with Swiss editorial aesthetics, custom inertial scroll physics, morphing project cards, floating AI capsules, and cinematic transitions.",
+  "architectural_notes": [
+    "Single HTML file with embedded CSS and JS — no external dependencies",
+    "Light theme only: off-white #F8F7F5 base, charcoal #1A1A1A text, sage #8A9E8C and slate blue #6B7FA3 accents",
+    "Custom SmoothScroll class: lerp 0.08, damping 0.85, spring physics with overshoot; no native scroll",
+    "Multi-plane parallax: bg 0.3x, mid 0.5x, content 1x, floating accents 1.15x with 50ms delay",
+    "All animations on transform/opacity only (GPU composited); will-change on animated elements"
+  ],
+  "known_issues": [
+    "JavaScript errors reported by user across scroll physics, morph-expand overlays, floating capsule animations, and/or parallax layers"
+  ],
+  "isFixRequest": true,
+  "existing_features": [
+    {
+      "id": "feature-rebuild-the-entire-single-self-contained-html-file-frontend-public-index-html-for-surya-ravichandran-s-7-chapter-spatial-portfolio-from-scratch-fixing-all-reported-javascript-errors-the-file-must-be-fully-production-ready-with-all-css-and-javascript-embedded-zero-external-dependencies-system-font-stack-only-and-must-pass-without-console-errors-include-proper-seo-meta-tags-title-description-og-title-og-description-og-image-canonical-url-and-a-schema-org-person-json-ld-block-with-name-surya-ravichandran-jobtitle-creative-systems-engineer-ai-ml-developer-unreal-engine-3d-creator-email-suryaravichandran006-gmail-com-and-location-chennai-india",
+      "title": "Rebuild the entire single self-contained HTML file (`frontend/public/index.html`) for Surya Ravichandran's 7-chapter spatial portfolio from scratch, fixing all reported JavaScript errors. The file must be fully production-ready with all CSS and JavaScript embedded, zero external dependencies (system font stack only), and must pass without console errors. Include proper SEO meta tags (title, description, og:title, og:description, og:image), canonical URL, and a Schema.org Person JSON-LD block with name 'Surya Ravichandran', jobTitle 'Creative Systems Engineer · AI/ML Developer · Unreal Engine & 3D Creator', email 'suryaravichandran006@gmail.com', and location 'Chennai, India'.",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-fix-the-custom-inertial-smooth-scroll-system-the-smoothscroll-class-must-correctly-track-current-target-velocity-ease-0-08-damping-0-85-apply-lerp-per-layer-main-0-08-background-0-04-floating-accents-0-06-with-50ms-delay-spring-overshoot-on-fast-scroll-damping-0-75-stiffness-0-15-and-disable-native-scroll-on-body-all-without-throwing-errors-or-causing-scroll-jank",
+      "title": "Fix the custom inertial smooth scroll system. The SmoothScroll class must correctly track `current`, `target`, `velocity`, `ease: 0.08`, `damping: 0.85`, apply lerp per layer (main 0.08, background 0.04, floating accents 0.06 with 50ms delay), spring overshoot on fast scroll (damping 0.75, stiffness 0.15), and disable native scroll on body — all without throwing errors or causing scroll jank.",
+      "reqIds": [
+        "REQ-18"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-fix-the-chapter-3-horizontal-scroll-project-rail-and-morph-expand-overlay-the-400vh-sticky-section-must-correctly-map-vertical-scroll-progress-to-horizontal-translatex-the-infinite-rail-loop-must-reset-position-cleanly-and-the-card-morph-expand-overlay-must-animate-from-the-card-s-getboundingclientrect-to-full-viewport-and-back-without-errors-all-hover-light-sweep-touch-momentum-and-auto-advance-logic-must-work-error-free",
+      "title": "Fix the Chapter 3 horizontal-scroll project rail and morph-expand overlay. The 400vh sticky section must correctly map vertical scroll progress to horizontal translateX, the infinite rail loop must reset position cleanly, and the card morph-expand overlay must animate from the card's getBoundingClientRect() to full viewport and back without errors. All hover light-sweep, touch momentum, and auto-advance logic must work error-free.",
+      "reqIds": [
+        "REQ-19"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-fix-the-chapter-4-ai-systems-floating-capsule-physics-and-svg-connection-lines-the-requestanimationframe-loop-driving-capsule-drift-via-sin-cos-must-not-throw-errors-capsules-must-float-smoothly-on-desktop-and-be-static-on-mobile-768px-svg-proximity-connection-lines-must-update-correctly-each-frame-without-errors",
+      "title": "Fix the Chapter 4 AI Systems floating capsule physics and SVG connection lines. The requestAnimationFrame loop driving capsule drift via sin/cos must not throw errors; capsules must float smoothly on desktop and be static on mobile (< 768px). SVG proximity connection lines must update correctly each frame without errors.",
+      "reqIds": [
+        "REQ-20"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-fix-the-multi-plane-parallax-depth-system-and-all-intersectionobserver-based-scroll-reveal-animations-across-all-chapters-parallax-layers-0-3x-0-5x-1x-1-15x-must-update-correctly-inside-the-single-top-level-raf-loop-all-chapter-fade-up-blur-reveal-and-staggered-entrance-animations-triggered-by-intersectionobserver-must-fire-correctly-without-errors",
+      "title": "Fix the multi-plane parallax depth system and all IntersectionObserver-based scroll-reveal animations across all chapters. Parallax layers (0.3x, 0.5x, 1x, 1.15x) must update correctly inside the single top-level rAF loop. All chapter fade-up, blur-reveal, and staggered entrance animations triggered by IntersectionObserver must fire correctly without errors.",
+      "reqIds": [
+        "REQ-21"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Chapter 1 Hero: Swiss headline, CSS glass orb with mouse parallax, role badges, scroll-triggered scale animation",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Chapter 2 Philosophy: Pull quote, three principle columns with staggered fade-up on scroll",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Chapter 3 Projects: Horizontal scroll section (400vh sticky), physics-driven rail, 4 project cards with morph-expand on click and hover light sweep",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Chapter 4 AI Systems: Floating physics capsule pills with SVG connection lines and hover tooltips",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Chapter 5 Achievements: Large faded year numbers, staggered achievement cards for ISRO and Hackathon wins",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Chapter 6 Experience: Parallax depth between content and faded year background, blur-reveal text animations, ML Engineer and Education entries",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Chapter 7 Contact: Floating-label form, spring-physics submit button with checkmark confirmation, footer with social links",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Custom inertial smooth scroll system with spring physics, velocity tracking, lerp layers, and no native scroll",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Fixed nav with blur-on-scroll, hide/show on scroll direction, SR monogram, mobile hamburger overlay",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Page load staggered entrance, custom CSS cursor dot, SEO meta tags, Schema.org JSON-LD, mobile touch momentum for projects",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-11",
+      "summary": "Create a single self-contained HTML file (`frontend/public/index.html` or equivalent) with all CSS and JavaScript embedded. The file must be fully production-ready, rendering the complete 7-chapter portfolio for Surya Ravichandran with zero external dependencies (system font stack only). Include proper SEO meta tags (title, description, og:title, og:description, og:image), canonical URL, and a Schema.org Person JSON-LD block with name 'Surya Ravichandran', jobTitle 'Creative Systems Engineer · AI/ML Developer · Unreal Engine & 3D Creator', email 'suryaravichandran006@gmail.com', and location 'Chennai, India'.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-12",
+      "summary": "Implement the global CSS design system using CSS custom properties as specified: --bg-primary: #F8F7F5, --bg-cool: #F2F4F7, --bg-warm: #F7F4F0, --text-primary: #1A1A1A, --text-secondary: #6B6B6B, --text-muted: #9A9A9A, --accent-sage: #8A9E8C, --accent-slate: #6B7FA3, --shadow-soft, --shadow-medium, --radius-card: 24px, --radius-pill: 100px. Font stack: `-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif`. Light theme only — no dark mode. All interactive corners minimum 8px radius, cards 24–32px. Shadows soft, wide, and natural. Global easing: `cubic-bezier(0.23, 1, 0.32, 1)` for standard transitions; `cubic-bezier(0.34, 1.56, 0.64, 1)` for spring/bounce. Duration tokens: 150ms micro, 300ms short, 600ms medium, 1000ms long.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-13",
+      "summary": "Implement the custom physics-based smooth scroll system in JavaScript. Intercept all wheel events and animate scroll manually via requestAnimationFrame. Use a SmoothScroll class tracking `current`, `target`, `velocity`, `ease: 0.08`, `damping: 0.85`. Apply lerp per layer: main content 0.08, background layers 0.04, floating accents 0.06 with 50ms delay offset. On fast scroll apply spring overshoot with damping 0.75 and stiffness 0.15. Disable native scroll on the document body. Include a debounced resize handler.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-14",
+      "summary": "Implement a fixed top navigation bar. Style: transparent background that acquires `backdrop-filter: blur(12px)` and a very subtle border-bottom on scroll. Logo: 'SR' minimal monogram left-aligned. Nav links right-aligned: Philosophy · Craft · Systems · Contact — all smooth-scroll anchors. A 'Download Resume' link/button also in the nav. Nav hides (translateY(-100%)) when scrolling down and reappears when scrolling up, detected via scroll velocity sign. On mobile (< 768px): show hamburger icon; tap opens full-screen overlay menu with large stacked nav links.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-15",
+      "summary": "Build Chapter 1 — Hero section (full viewport height). Left side: massive Swiss headline 'SURYA RAVICHANDRAN' — font-size clamp(64px, 12vw, 160px), font-weight 300, letter-spacing -0.03em, line-height 0.9. Below: tagline 'Designing intelligent digital systems.' in light weight with generous spacing. Right side: pure-CSS glass orb (300px circle) using radial-gradient highlights, inset box-shadow for refraction simulation, slow 60s CSS rotation animation, and JS mouse parallax (±20px on mouse movement). Bottom: three role badge pills: 'Creative Systems Engineer', 'AI/ML Developer', 'Unreal Engine & 3D Creator'. Scroll indicator: subtle animated chevron. On scroll: headline scales from 1.0 to 0.6 and orb translateY upward; background slightly cools. Page load entrance: background fades in 0ms → nav slides down 200ms → headline letter-split animation 400ms → orb fades + scales from 0.8 at 600ms. On mobile: headline scales to clamp(48px,12vw,72px), orb repositions below text.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-16",
+      "summary": "Build Chapter 2 — Philosophy section. Background: slightly cooler #F4F5F7. Large centered pull quote: 'Architecting the intersection of intelligence and imagination.' Three columns below with CSS-drawn minimal icons: (1) 'Systematic Thinking' — Engineering predictive logic from complex data; (2) 'Spatial Craft' — Building immersive 3D and interactive experiences; (3) 'Intelligent Design' — Merging AI systems with human-centered interfaces. Each column fades up (opacity 0→1, translateY 30px→0) with staggered 150ms delay using IntersectionObserver. On mobile: columns stack vertically.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-17",
+      "summary": "Build Chapter 3 — Craft / Projects as a horizontal scroll section. Section height: 400vh. Inner container: `position: sticky; top: 0; overflow: hidden`. JS maps vertical scroll progress (within the sticky section) to horizontal `translateX` on a project rail, with smooth physics applied to horizontal movement. Apply `perspective: 1200px` and slight `rotateY` on the container during active scrolling. Project rail: 4 cards × 480px + 32px gap, duplicated ×3 for seamless infinite loop; JS resets position when rail overflows. Auto-advance at 0.3px/frame when not actively scrolling. Card specs: Card 1 — 'Location-Based Attendance System' (Jul 2024–Dec 2024), badge 'Mobile Application', subtitle 'Automating presence through spatial intelligence', tools: JavaScript/Kotlin/Dart/TypeScript, abstract CSS art (location pin + grid), background #EDE8E0. Card 2 — '3D Endless Runner Game' (May 2023), badge 'Unreal Engine · Game Dev', subtitle 'High-velocity 3D experience for mobile', tools: Unreal Engine/Blender/C++, abstract CSS art (speed lines + 3D grid), background #E8ECF0. Card 3 — 'AI Fault Detection Model' (Oct 2023), badge 'Machine Learning', subtitle 'Predictive maintenance before failure occurs', tools: Python/Scikit-learn/Data Analysis, abstract CSS art (sine wave/data vis), background #E8EDE8. Card 4 — 'Bank Charge Classifier' (Work Experience), badge 'ML · Data Science', subtitle 'Engineering balance in imbalanced datasets', tools: Python/Logistic Regression/SMOTE, abstract CSS art (balance scale/data distribution), background #ECEAF4. Card hover: translateY(-8px) scale(1.02), deepened shadow, ::after light sweep linear-gradient animation, transition `all 0.4s cubic-bezier(0.23,1,0.32,1)`. On mobile: horizontal swipe with touchstart/touchmove/touchend velocity tracking and momentum scrolling.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-18",
+      "summary": "Implement the card morph-expand detail overlay for Chapter 3 project cards. On card click: capture card's `getBoundingClientRect()`; create a full-screen overlay that animates from the card's exact position/size (border-radius 32px) to full viewport (border-radius 16px) using CSS transitions. Backdrop behind overlay blurs. Inside the expanded sheet: large abstract CSS hero art area, project overview paragraph, tools grid with pill badges, three sections (Challenges / Solutions / Lessons) with representative copy per project, and a mini gallery of 3 abstract CSS panels that slide horizontally. Close button (X, top-right) triggers reverse morph animation back to card rect. All content inside the sheet reveals with staggered opacity + translateY animation.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-19",
+      "summary": "Build Chapter 4 — AI Systems section. Background: #F2F4F7. Title: 'Systems Intelligence'. Subtitle: 'Engineering predictive logic from complex data.' Six floating capsule pills with frosted-glass style: Python, Logistic Regression, Data Balancing, Feature Engineering, Model Optimization, Synthetic Data Generation. Each capsule has position, velocity, and a unique phase offset; they drift gently using sin/cos in a requestAnimationFrame loop. On desktop these float freely; on mobile they are static. Hover: scale(1.1), increased shadow, description tooltip appears below capsule. Behind capsules: an SVG canvas draws connection lines between capsules that are within proximity — lines at opacity 0.08 with animated stroke-dashoffset.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-20",
+      "summary": "Build Chapter 5 — Achievements section. Background: #F7F5F2. Title: 'Recognition'. Large faded year numbers on the left (font-size 120px, opacity 0.08, font-weight 700). Two achievement cards on the right, staggered 150ms apart, each animating in with opacity 0→1 and translateY(30px)→0 via IntersectionObserver. Achievement 1: Year 2020, Title 'White Cane — 1st Place', Event 'ISRO Live Model Competition', description about obstacle-detection white cane for visually impaired, badge '1st Place · National'. Achievement 2: Year 2023, Title 'AI Fault Detection — 2nd Prize', Event 'College Hackathon', description about predictive maintenance ML, badge '2nd Prize · Hackathon'. Spring easing (`cubic-bezier(0.34,1.56,0.64,1)`) on card entrance.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-21",
+      "summary": "Build Chapter 6 — Experience section. Background: slightly warmer variant of the base palette. Title: 'Craft & Experience' in large editorial type. Absolute-positioned faded year '2024' behind content (font-size 280px, opacity 0.04). Two entries: (1) ML Engineer experience — Role 'ML Engineer — Data Intelligence', Duration '2024', description covering logistic regression on imbalanced banking data, SMOTE synthesis, feature engineering, model optimization; tech pills: Python, Logistic Regression, SMOTE, Feature Engineering. (2) Education — VIT Chennai, B.Tech Computer Science (AIML), 2023–2027, GPA 8.33/10. Implement parallax depth: content scrolls at 0.85x speed, background year number scrolls at 0.5x speed. Text reveals with opacity + blur(4px)→blur(0) animation triggered by IntersectionObserver.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-22",
+      "summary": "Build Chapter 7 — Contact section. Background: #F7F4F0. Large headline: 'Let's Build Something Intelligent.' Subtext: 'Available for collaboration, research, and creative engineering.' Contact info: email suryaravichandran006@gmail.com and phone +91 7845748002 displayed elegantly. Contact form with three fields: Name (rounded-full), Email (rounded-full), Message (textarea, border-radius 24px). No visible labels — use floating placeholder style (placeholder text lifts on focus). Border: 1px solid #D8D4CC; focus border: #8A9E8C; subtle box-shadow on hover. Submit button 'Send Message': on click compresses to scale(0.96) then springs to scale(1.04) then settles at 1.0 via JS class toggling. After 'send': button transforms to a checkmark confirmation with slide animation. Footer below: copyright, placeholder GitHub and LinkedIn social icon links.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-23",
+      "summary": "Implement the multi-plane parallax depth system globally. Assign CSS transform layers to all sections: Layer 1 (background decorative elements) translates at 0.3x scroll speed; Layer 2 (glass shapes/orbs) at 0.5x; Layer 3 (primary content) at 1x (normal); Layer 4 (floating accents) at 1.15x with 50ms delay. Scatter small frosted-glass decorative circles (60–120px) throughout sections — each with `background: rgba(255,255,255,0.6); backdrop-filter: blur(6px); border: 1px solid rgba(255,255,255,0.8); box-shadow: inset 0 1px 0 rgba(255,255,255,0.9), 0 8px 32px rgba(0,0,0,0.06)` — each drifting at a distinct parallax rate.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-24",
+      "summary": "Implement a custom CSS cursor system. Replace the default cursor with a small dot element (12px, circular) that follows mouse position via JS. On hover over interactive elements (buttons, cards, links, nav items) the dot scales up (scale 2.5) and changes blend mode or opacity to indicate interactivity. Transitions on the dot: 150ms ease. On click: brief compression (scale 0.7) then release.",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-25",
+      "summary": "Apply performance best practices throughout: set `will-change: transform` on all animated elements; confine all animations to `transform` and `opacity` CSS properties only (no animating width/height/top/left); use a single top-level requestAnimationFrame loop for scroll, parallax, and floating physics; debounce the window resize handler; on mobile (< 768px) disable floating physics for AI capsules and reduce parallax intensity.",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-26",
+      "summary": "Apply a cohesive Awwwards-calibre visual theme throughout the entire file. The aesthetic must feel like an Apple keynote presentation fused with Swiss editorial print design and a spatial art installation. Enforce: generous whitespace and architectural section padding (min 120px vertical), large faded section-number or year typographic watermarks, editorial-scale headlines with tight tracking, glass surface materials used sparingly for depth, and a consistent warm-light spatial atmosphere across all 7 chapters. The design must feel considered, not templated.",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "SURYA — Spatial Portfolio",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

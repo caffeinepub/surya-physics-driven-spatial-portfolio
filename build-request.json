@@ -1,0 +1,125 @@
+{
+  "kind": "build_request",
+  "title": "Fix all JavaScript errors and rebuild clean production-ready portfolio",
+  "projectName": "SURYA Portfolio",
+  "priority": "high",
+  "requirements": [
+    {
+      "id": "REQ-17",
+      "text": "Rebuild the entire single self-contained HTML file (`frontend/public/index.html`) for Surya Ravichandran's 7-chapter spatial portfolio from scratch, fixing all reported JavaScript errors. The file must be fully production-ready with all CSS and JavaScript embedded, zero external dependencies (system font stack only), and must pass without console errors. Include proper SEO meta tags (title, description, og:title, og:description, og:image), canonical URL, and a Schema.org Person JSON-LD block with name 'Surya Ravichandran', jobTitle 'Creative Systems Engineer · AI/ML Developer · Unreal Engine & 3D Creator', email 'suryaravichandran006@gmail.com', and location 'Chennai, India'.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-7",
+          "msg-9"
+        ],
+        "quotes": [
+          "i think there are errors in the code pls check",
+          "yes do it"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The file renders without any JavaScript console errors or exceptions",
+        "All 7 chapters (Hero, Philosophy, Projects, AI Systems, Achievements, Experience, Contact) are fully visible and functional",
+        "No external resource dependencies — all CSS and JS are embedded inline",
+        "SEO meta tags and Schema.org JSON-LD are present and correct"
+      ]
+    },
+    {
+      "id": "REQ-18",
+      "text": "Fix the custom inertial smooth scroll system. The SmoothScroll class must correctly track `current`, `target`, `velocity`, `ease: 0.08`, `damping: 0.85`, apply lerp per layer (main 0.08, background 0.04, floating accents 0.06 with 50ms delay), spring overshoot on fast scroll (damping 0.75, stiffness 0.15), and disable native scroll on body — all without throwing errors or causing scroll jank.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-7"
+        ],
+        "quotes": [
+          "i think there are errors in the code pls check"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Scrolling the page produces smooth inertial movement with no console errors",
+        "Native scroll is disabled; all scrolling is driven by the custom physics loop",
+        "Fast scroll triggers spring overshoot and settles correctly",
+        "Resize debounce handler fires without errors"
+      ]
+    },
+    {
+      "id": "REQ-19",
+      "text": "Fix the Chapter 3 horizontal-scroll project rail and morph-expand overlay. The 400vh sticky section must correctly map vertical scroll progress to horizontal translateX, the infinite rail loop must reset position cleanly, and the card morph-expand overlay must animate from the card's getBoundingClientRect() to full viewport and back without errors. All hover light-sweep, touch momentum, and auto-advance logic must work error-free.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-7"
+        ],
+        "quotes": [
+          "i think there are errors in the code pls check"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Horizontal project rail scrolls in sync with vertical page scroll without errors",
+        "Infinite loop resets position seamlessly without visual jump",
+        "Clicking a project card opens the morph-expand overlay animating from card rect to full viewport",
+        "Closing the overlay reverses the morph animation back to the card rect",
+        "Touch swipe momentum works on mobile"
+      ]
+    },
+    {
+      "id": "REQ-20",
+      "text": "Fix the Chapter 4 AI Systems floating capsule physics and SVG connection lines. The requestAnimationFrame loop driving capsule drift via sin/cos must not throw errors; capsules must float smoothly on desktop and be static on mobile (< 768px). SVG proximity connection lines must update correctly each frame without errors.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-7"
+        ],
+        "quotes": [
+          "i think there are errors in the code pls check"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Floating capsule animation loop runs without console errors",
+        "On desktop, capsules drift with gentle sin/cos motion",
+        "On mobile, capsules are rendered statically with no animation loop running",
+        "SVG connection lines draw and update between nearby capsules without errors"
+      ]
+    },
+    {
+      "id": "REQ-21",
+      "text": "Fix the multi-plane parallax depth system and all IntersectionObserver-based scroll-reveal animations across all chapters. Parallax layers (0.3x, 0.5x, 1x, 1.15x) must update correctly inside the single top-level rAF loop. All chapter fade-up, blur-reveal, and staggered entrance animations triggered by IntersectionObserver must fire correctly without errors.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-7"
+        ],
+        "quotes": [
+          "i think there are errors in the code pls check"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Parallax depth layers move at their respective speed ratios without console errors",
+        "IntersectionObserver callbacks fire correctly for all sections",
+        "Philosophy columns, Achievements cards, Experience entries all fade/slide in on scroll",
+        "Page load entrance sequence (background → nav → headline → orb) completes without errors"
+      ]
+    }
+  ],
+  "constraints": [
+    "All output must be a single self-contained HTML file at frontend/public/index.html with no external dependencies",
+    "Do not modify any files under frontend/src/hooks/ or frontend/src/main.tsx",
+    "Light theme only — no dark mode",
+    "Use system font stack only: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif",
+    "All animations must use only transform and opacity CSS properties — no animating width/height/top/left",
+    "Single top-level requestAnimationFrame loop for scroll, parallax, and floating physics"
+  ],
+  "nonGoals": [
+    "Adding new sections or chapters beyond the existing 7",
+    "Changing the visual design language or color palette",
+    "Adding external font libraries or icon libraries",
+    "Backend functionality or form submission logic",
+    "Dark mode support"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}
